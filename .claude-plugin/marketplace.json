@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "devcoach",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "description": "Learn from the code your AI writes: one short lesson at a time on what you don't know yet, drawn from what Claude Code just built. Knowledge map, coaching notebook, web dashboard, all local. Brings the devcoach MCP server, the two hooks that pace the lessons and the devcoach skill.",
       "author": {
         "name": "UltimaPhoenix",
@@ -32,13 +32,13 @@
       ],
       "source": {
         "source": "archive",
-        "url": "https://github.com/UltimaPhoenix/dev-coach/releases/download/v3.0.0/devcoach-plugin-archive-3.0.0.zip",
-        "sha256": "98a53dac98377a99cc7af0d779d3d13903f6e1cfe4ddb986f6518f5f3e25fd6e"
+        "url": "https://github.com/UltimaPhoenix/dev-coach/releases/download/v3.0.1/devcoach-plugin-archive-3.0.1.zip",
+        "sha256": "635a59653dcc846317842550253708c349b312edbb33e508eeaf754b75eea5e6"
       }
     },
     {
       "name": "devcoach-cli",
-      "version": "3.0.0",
+      "version": "3.0.1",
       "description": "Learn from the code your AI writes: one short lesson at a time on what you don't know yet, drawn from what Claude Code just built. Knowledge map, coaching notebook, web dashboard, all local. No MCP server: the hooks pace the lessons and Claude Code runs devcoach's operations as shell commands (devcoach-cli api).",
       "author": {
         "name": "UltimaPhoenix",
@@ -62,8 +62,8 @@
       ],
       "source": {
         "source": "archive",
-        "url": "https://github.com/UltimaPhoenix/dev-coach/releases/download/v3.0.0/devcoach-cli-plugin-archive-3.0.0.zip",
-        "sha256": "9b8df6dd8b43dff6d0a2bfe73c3ccfd5c57464b70cf120d3c964549b95a4b1b4"
+        "url": "https://github.com/UltimaPhoenix/dev-coach/releases/download/v3.0.1/devcoach-cli-plugin-archive-3.0.1.zip",
+        "sha256": "e312ce3073f5ccd6822a6ed4a775e013c63af84a63b2c5f741a67aa9895057c9"
       }
     }
   ]
